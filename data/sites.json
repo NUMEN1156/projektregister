@@ -1,10 +1,10 @@
 {
   "generated_from": "live metadata harvest",
-  "generated_at": "2026-12-31T05:19:58Z",
+  "generated_at": "2027-01-01T05:22:31Z",
   "count": 14,
   "summary": {
-    "live": 10,
-    "guarded": 4,
+    "live": 14,
+    "guarded": 0,
     "unreachable": 0
   },
   "sites": [
@@ -16,9 +16,9 @@
       "host": "abstractbg-qehn8ouj.manus.space",
       "origin": "Manus",
       "accent": "#d8b35a",
-      "status": 403,
-      "seconds": 0.5,
-      "image": null,
+      "status": 200,
+      "seconds": 11.17,
+      "image": "assets/img/01.webp",
       "monogram": "AB"
     },
     {
@@ -29,9 +29,9 @@
       "host": "nexus11-9buqg3df.manus.space",
       "origin": "Manus",
       "accent": "#d8b35a",
-      "status": 403,
-      "seconds": 0.42,
-      "image": null,
+      "status": 200,
+      "seconds": 11.17,
+      "image": "assets/img/02.webp",
       "monogram": "N1"
     },
     {
@@ -43,7 +43,7 @@
       "origin": "Manus",
       "accent": "#d8b35a",
       "status": 200,
-      "seconds": 0.65,
+      "seconds": 0.77,
       "image": "assets/img/03.webp",
       "monogram": "AS"
     },
@@ -56,7 +56,7 @@
       "origin": "Manus",
       "accent": "#d8b35a",
       "status": 200,
-      "seconds": 0.74,
+      "seconds": 0.91,
       "image": "assets/img/04.webp",
       "monogram": "NR"
     },
@@ -68,8 +68,8 @@
       "host": "kiworkdash-mmeulqdy.manus.space",
       "origin": "Manus",
       "accent": "#d8b35a",
-      "status": 403,
-      "seconds": 0.46,
+      "status": 200,
+      "seconds": 5.42,
       "image": "assets/img/05.webp",
       "monogram": "AN"
     },
@@ -82,7 +82,7 @@
       "origin": "Lovable",
       "accent": "#a678f0",
       "status": 200,
-      "seconds": 0.41,
+      "seconds": 0.48,
       "image": null,
       "monogram": "AS"
     },
@@ -95,7 +95,7 @@
       "origin": "Manus",
       "accent": "#d8b35a",
       "status": 200,
-      "seconds": 0.64,
+      "seconds": 0.81,
       "image": "assets/img/07.webp",
       "monogram": "KG"
     },
@@ -108,7 +108,7 @@
       "origin": "Manus",
       "accent": "#d8b35a",
       "status": 200,
-      "seconds": 0.65,
+      "seconds": 0.77,
       "image": "assets/img/08.webp",
       "monogram": "ΩO"
     },
@@ -120,8 +120,8 @@
       "host": "labelpitch-6tb8ruwk.manus.space",
       "origin": "Manus",
       "accent": "#d8b35a",
-      "status": 403,
-      "seconds": 0.47,
+      "status": 200,
+      "seconds": 3.99,
       "image": "assets/img/09.webp",
       "monogram": "LP"
     },
@@ -134,7 +134,7 @@
       "origin": "Manus",
       "accent": "#d8b35a",
       "status": 200,
-      "seconds": 0.61,
+      "seconds": 0.86,
       "image": "assets/img/10.webp",
       "monogram": "PS"
     },
@@ -147,7 +147,7 @@
       "origin": "Manus",
       "accent": "#d8b35a",
       "status": 200,
-      "seconds": 0.75,
+      "seconds": 1.55,
       "image": "assets/img/11.webp",
       "monogram": "HP"
     },
@@ -160,7 +160,7 @@
       "origin": "Lovable",
       "accent": "#a678f0",
       "status": 200,
-      "seconds": 1.0,
+      "seconds": 1.66,
       "image": "assets/img/12.webp",
       "monogram": "Ω–"
     },
@@ -173,7 +173,7 @@
       "origin": "Lovable",
       "accent": "#a678f0",
       "status": 200,
-      "seconds": 0.62,
+      "seconds": 0.66,
       "image": "assets/img/13.webp",
       "monogram": "CQ"
     },
@@ -186,7 +186,7 @@
       "origin": "AgentUI",
       "accent": "#4fd1b0",
       "status": 200,
-      "seconds": 0.3,
+      "seconds": 0.39,
       "image": "assets/img/14.webp",
       "monogram": "AG"
     }
